@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Registration Form</title>
+</head>
+<body>
+<div class="form-container">
+    <h2>Registration Form :</h2>
+
+    <form>
+
+        <div class="form-group">
+            <input type="text" placeholder="Name*" required id="Name">
+        </div>
+
+        <div class="form-group">
+            <input type="email" placeholder="Email*" required id="Email">
+        </div>
+
+        <div class="form-group">
+            <input type="text" placeholder="Phone*" required id="Phone">
+        </div>
+
+        <div class="form-group">
+            <select id="subject" required>
+                <option value="">Subject*</option>
+                <option value="english">English</option>
+                <option value="urdu">Urdu</option>
+                <option value="math">Math</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <textarea id="message" placeholder="Message*" required></textarea>
+        </div>
+
+        <button id="submit-btn">Submit</button>
+
+    </form>
+</div>
+
+</body>
+</html>
